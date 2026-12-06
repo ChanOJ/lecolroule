@@ -1,6 +1,7 @@
 .DS_Store
 node_modules/
 dist/
+tmp/
 
 # Secrets: never committed. Secret values live in Proton Pass and in GitHub
 # secrets; infra/secrets.env only holds Proton Pass references (pass://...).
