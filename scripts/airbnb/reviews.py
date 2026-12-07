@@ -87,8 +87,12 @@ def public_listing() -> tuple[float, int]:
                       "(KHTML, like Gecko) Version/17.0 Safari/605.1.15",
         "Accept-Language": "fr-FR,fr;q=0.9"})
     html = urllib.request.urlopen(request, timeout=30).read().decode("utf-8", "replace")
-    rating = re.search(r'"starRating":([0-9.]+)', html)
-    count = re.search(r'"reviewCount":([0-9]+)', html)
+    # The structured data of the page (schema.org): {"aggregateRating":
+    # {"@type":"AggregateRating","ratingValue":4.92,"ratingCount":"77"}}. The
+    # keys the page used before ("starRating", "reviewCount") are gone.
+    block = re.search(r'"aggregateRating"\s*:\s*\{[^{}]*\}', html)
+    rating = re.search(r'"ratingValue"\s*:\s*([0-9.]+)', block.group(0)) if block else None
+    count = re.search(r'"ratingCount"\s*:\s*"?([0-9]+)', block.group(0)) if block else None
     if not rating or not count:
         raise Stop("note ou nombre d'avis introuvable sur la page publique de l'annonce (format changé ?)")
     return round(float(rating.group(1)), 2), int(count.group(1))
