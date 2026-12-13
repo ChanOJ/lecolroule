@@ -9,10 +9,20 @@
 # stay, the stars, the language it was written in (`lang`), its original `text`,
 # and its translation into each other language of the site (`translations`).
 # The page shows the text of its language, shortened.
-updated: 2026-12-07
+updated: 2026-12-13
 rating: 4.92
-count: 77
+count: 78
 reviews:
+  - name: Elodie
+    date: 2026-12-13
+    stars: 5
+    lang: fr
+    text: "Logement encore mieux qu'en photos ! Bien agencé, bien équipé, très pratique. Mais il était plus loin qu'annoncé, on a mis 20 min pour descendre sur un route pas très pratiquable en piéton, c'est dommage. On a passé un super séjour, l'arrivée autonome est bien pratique, la conciergerie tres réactive et arrangeante."
+    translations:
+      en: "Accommodation even better than in the photos! Well laid out, well equipped, very practical. But it was further away than advertised; it took us 20 min to walk down along a road that isn't very practical on foot, which is a shame. We had a great stay, the self check-in is really handy, and the concierge service very responsive and accommodating."
+      nl: "Accommodatie nog beter dan op de foto's! Goed ingedeeld, goed uitgerust, heel praktisch. Maar het lag verder dan aangegeven, we deden 20 min over de afdaling langs een weg die te voet niet erg begaanbaar is, jammer. We hebben een super verblijf gehad, de zelfstandige aankomst is heel handig, de conciërgeservice erg snel en flexibel."
+      de: "Unterkunft noch besser als auf den Fotos! Gut aufgeteilt, gut ausgestattet, sehr praktisch. Aber sie lag weiter entfernt als angegeben, wir brauchten 20 Min. für den Weg hinunter auf einer Strasse, die zu Fuss nicht sehr gut begehbar ist, schade. Wir hatten einen super Aufenthalt, die selbstständige Anreise ist sehr praktisch, der Concierge-Service sehr reaktionsschnell und entgegenkommend."
+      it: "Alloggio ancora meglio che in foto! Ben organizzato, ben attrezzato, molto pratico. Però era più lontano di quanto indicato, ci abbiamo messo 20 min per scendere lungo una strada poco praticabile a piedi, peccato. Abbiamo trascorso un soggiorno fantastico, l'arrivo in autonomia è molto comodo, il servizio di concierge molto reattivo e disponibile."
   - name: Mick
     date: 2026-09-06
     stars: 5
@@ -43,13 +53,3 @@ reviews:
       en: "We stayed 3 nights in Charles and Hélène's lovely flat and had a fantastic time. The flat is very spacious and exceptionally well equipped, and cosily decorated too. There is plenty of storage space. We really, really loved the large terrace, which meant we could eat outside for 3 days. We very much liked the little coat-hook men on the wall :-) We chose this place for the magnificent view and knew that the centre was a good 20-minute walk away. The way to the centre via the panoramic path is very manageable going down, but walking back up and in the dark is not so easy. You need to take this into account, but it was clearly communicated. Charles and Hélène communicate very clearly and quickly, and give clear instructions on access to the flat and all the operating instructions. Valloire and the surrounding area is a fantastic place to stay and we would love to come back!"
       de: "Wir haben 3 Nächte in der schönen Wohnung von Charles und Hélène verbracht und hatten dort eine fantastische Zeit. Die Wohnung ist sehr geräumig und besonders gut ausgestattet, zudem gemütlich eingerichtet. Es gibt ausreichend Stauraum. Wir haben die grosse Terrasse ganz, ganz besonders geliebt, dank der wir 3 Tage lang draussen essen konnten. Sehr gut gefallen haben uns die Garderobenmännchen an der Wand :-) Wir haben diesen Ort wegen der grandiosen Aussicht gewählt und wussten, dass das Zentrum gut 20 Min. zu Fuss entfernt ist. Der Weg ins Zentrum über den Panoramaweg ist bergab sehr gut machbar, aber zurück nach oben und im Dunkeln zu gehen ist nicht so einfach. Man muss das berücksichtigen, aber es wurde klar kommuniziert. Charles und Hélène kommunizieren sehr klar und schnell und geben klare Anweisungen zum Zugang zur Wohnung und zu allen Gebrauchsanweisungen. Valloire und Umgebung ist ein fantastischer Ort für einen Aufenthalt und wir kommen sehr gerne wieder!"
       it: "Abbiamo soggiornato 3 notti nel bell'appartamento di Charles e Hélène, e abbiamo trascorso un periodo fantastico. L'appartamento è molto spazioso e particolarmente ben attrezzato, oltre che arredato in modo accogliente. C'è spazio sufficiente per riporre le cose. Abbiamo amato davvero, davvero tanto la grande terrazza, grazie alla quale abbiamo potuto mangiare fuori per 3 giorni. Ci sono piaciuti molto gli omini appendiabiti sulla parete :-) Abbiamo scelto questo posto per la vista grandiosa e sapevamo che il centro era a ben 20 min. a piedi. La strada verso il centro lungo il sentiero panoramico si fa molto bene in discesa, ma risalire e camminare al buio non è così scontato. Bisogna tenerne conto, ma è stato comunicato chiaramente. Charles e Hélène comunicano in modo molto chiaro e rapido, e danno istruzioni chiare sull'accesso all'appartamento e su tutte le modalità d'uso. Valloire e dintorni sono un posto fantastico in cui soggiornare e torneremo molto volentieri!"
-  - name: Moritz
-    date: 2026-07-04
-    stars: 4
-    lang: de
-    text: "Alles super, vielen Dank!"
-    translations:
-      fr: "Tout était super, merci beaucoup !"
-      en: "Everything was great, thank you very much!"
-      nl: "Alles super, hartelijk dank!"
-      it: "Tutto ottimo, grazie mille!"
