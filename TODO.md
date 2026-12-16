@@ -13,6 +13,13 @@ Dated items; remove an item once done (the history is in git).
 
 ## Infrastructure
 
+- 2026-12-07: Google Search Console reported a 404 on https://www.lecolroule.fr/images/vue,
+  discovered (not via the sitemap) from the scraped listing page
+  https://fr.geoview.info/le_col_roule,8755123217n, whose `image` field is
+  "https://www.lecolroule.fr/images/vue ete3.jpg" (space instead of the underscore, so
+  Googlebot crawls the URL truncated at the space). E-mail sent to contact@geoview.info on
+  2026-12-07 pointing them to the fixed cover image https://www.lecolroule.fr/cover.jpg (200).
+  The 404 is harmless and needs no action on our side; check whether geoview.info fixed its page.
 - After the Infomaniak provider was dropped (PR #116, 2026-11-17): the owner deletes the
   `INFOMANIAK_TOKEN` GitHub secret and Proton Pass item and revokes the token at Infomaniak
   (check it is done).
