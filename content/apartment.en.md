@@ -16,7 +16,7 @@ translationNotes:
 
 ![Lunch with view from the terrace of the flat in summer](/images/vue_ete3.jpg)
 
-Our 680 sqft (63 m²) duplex, with 3 bedrooms, terrace and parking (2 spaces, including a 7 kW EV charging point), constructed in 2010 for optimal thermal comfort, occupies an ideal location just [a 10-15 minute walk (downhill)](/shops) from Valloire's center (detailed information available on our [winter](/ski) and [summer](/summer) pages), shops, cable cars, and activities. Despite this proximity, it boasts a serene tranquility, free from the disturbances of traffic and neighboring noise.
+Our 680 sqft (63 m²) duplex, with 3 bedrooms, terrace and parking (2 spaces, including a 7 kW EV charging point), constructed in 2010 for optimal thermal comfort, occupies an ideal location just [a 10-15 minute walk (downhill)](/shops) from Valloire's centre (detailed information available on our [winter](/ski) and [summer](/summer) pages), shops, cable cars, and activities. Despite this proximity, it boasts a serene tranquility, free from the disturbances of traffic and neighbouring noise.
 
 {{< buttons >}}
 {{< button page="/shops" icon="store" title="commodities" >}}Commodities{{< /button >}}
@@ -72,7 +72,7 @@ Bedding with duvets or blankets at your choice (sheets and towels not provided, 
 - {{< icon name="compass" style="regular" title="compass" >}} Orientation: South-West
 - {{< icon name="skiing" title="skis" >}} Ski locker on the ground floor and glove dryer in the apartment
 - {{< icon name="parking" title="parking" >}} 2 private parking spaces with a 7 kW EV charging point (one charger for both)
-- {{< icon name="wifi" title="wifi" >}} Wifi 6 with high-speed fiber optic
+- {{< icon name="wifi" title="wifi" >}} Wifi 6 with high-speed fibre optic
 - {{< icon name="tv" title="tv" >}} Full-HD 47" television with Netflix, Prime Video and YouTube
 - {{< icon name="smoking-ban" title="non smoking" >}} Non-smoking apartment, vaping included (tolerated on the terrace)
 - {{< icon name="dog" title="dog" >}} Pets allowed (2 maximum)

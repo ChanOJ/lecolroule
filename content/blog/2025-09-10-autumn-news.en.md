@@ -8,7 +8,7 @@ Here it is, we have finally uploaded photos of the complete renovation of the ma
 
 Regarding the latest updates to the apartment, here is a non-exhaustive list:
 
-- 🛜 The internet connection has been upgraded to fiber: Wifi 6 and a speed of 1Gbps/500Mbps, for the tech-savvy.
+- 🛜 The internet connection has been upgraded to fibre: Wifi 6 and a speed of 1Gbps/500Mbps, for the tech-savvy.
 - 🍳 A new set of ceramic pans has finally replaced the old unusable Tefal ones.
 - 🏔️ The wood of the terrace (boards and railings) has been treated with linseed oil.
 - 🛏️ 4 memory foam pillows, deemed a bit too hard by some, have been replaced with new, more universally comfortable soft pillows.

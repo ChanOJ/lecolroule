@@ -17,7 +17,7 @@ ogImage: /images/vue_ete1.jpg
 
 {{< map route="getting-there" height="550" >}}
 
-{{< icon name="car" title="car" >}} If buses are unavailable, try cabs or carpooling:
+{{< icon name="car" title="car" >}} If buses are unavailable, try taxis or carpooling:
 
 - [Ariane Taxi](https://www.valloire.net/en/commerces-et-services/ariane-taxis-387013/)
 - [Valloire Taxi](https://www.valloire.net/en/commerces-et-services/valloire-taxi-532906/)
