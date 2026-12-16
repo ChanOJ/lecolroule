@@ -11,6 +11,13 @@ Dated items; remove an item once done (the history is in git).
   ("valform") and point every language to it (the link check, `scripts/check_links.py`, will not
   notice by itself).
 
+## External listings
+
+- December 2027: on the Tourist Office listing (Uska form of Valloire Tourisme), add the 2028
+  opening period and check the rates. A validated form is locked: ask the office for a new one.
+- December 2030: renew the 3-star classification (dated 2025-12-31, valid 5 years), then update
+  its date on the Locations de France listing.
+
 ## Infrastructure
 
 - 2026-12-07: Google Search Console reported a 404 on https://www.lecolroule.fr/images/vue,

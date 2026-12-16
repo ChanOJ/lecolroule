@@ -237,6 +237,13 @@ Flow: write the post in French, preview it locally (the e-mail at
 `http://localhost:1313/fr/blog/<post>/email.html`), translate it, merge, deploy to test then prod,
 run the workflow in `test` mode, check the e-mails, then run it in `send` mode.
 
+## External listings
+
+The flat is also listed, outside this repository and updated by hand, on Airbnb, on the Valloire
+Tourist Office's site (Uska form sent by Valloire Tourisme, FR/EN/DE/IT/NL descriptions) and on
+Locations de France (furnished tourist rentals, owner back office). Check them when a fact about
+the flat changes (beds, equipment, classification, booking URL).
+
 ## Google Business Profile
 
 A French blog post is also published as an "Update" on the Google listing of the flat
