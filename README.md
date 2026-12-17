@@ -296,6 +296,12 @@ ePrivacy rules), so it has no cookie banner:
 - Maps are OpenStreetMap (`map` shortcode, Leaflet): no cookie; the tiles come from
   tile.openstreetmap.org (light use, within its usage policy, attribution shown).
 - `lcr_lang` (language menu) only stores a choice the visitor made.
+- Visits are counted without script or cookie, from bunny's access logs: the private repo
+  `ChanOJ/Site-Analytics` streams the prod pull zone's logs (kept 3 days by bunny) into
+  GoatCounter (site `lecolroule`) every hour, from GitHub Actions, without storing them.
+  GoatCounter needs the full IP and User-Agent to tell visits apart, so the prod pull zone logs
+  full IPs (`log_anonymized = false` in `infra/main.tf`, bunny DPA accepted); test keeps them
+  masked. The privacy page describes it ("Journaux techniques et mesure d'audience").
 - Privacy policy: `content/privacy.<lang>.md` (not in the menu; linked from the footer, `i18n` key
   `privacy`), also required by the Google OAuth consent screen. Update it when a service is added
   (newsletter, maps, analytics...).

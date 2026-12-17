@@ -6,18 +6,18 @@ description: "Personenbezogene Daten auf lecolroule.fr: keine Tracking-Cookies, 
 ogImage: /images/vue_hiver1.jpg
 ---
 
-*Letzte Aktualisierung: 2026-11-22.*
+*Letzte Aktualisierung: 2026-12-17.*
 
 Diese Website wird von Hélène und Charles betrieben, den Eigentümern der Ferienwohnung Le Col Roulé in Valloire. Fragen zu Ihren Daten: [contact@lecolroule.fr](mailto:contact@lecolroule.fr).
 
 ### Was wir nicht tun
 
-Keine Tracking-Cookies, keine Reichweitenmessung, keine Werbung, keine Schriften oder Skripte von Drittdiensten. Deshalb hat die Website kein Cookie-Banner.
+Keine Tracking-Cookies, kein Skript zur Reichweitenmessung, keine Werbung, keine Schriften oder Skripte von Drittdiensten. Deshalb hat die Website kein Cookie-Banner.
 
 ### Was die Website speichert
 
 - **Sprachwahl**: Wenn Sie im Menü eine Sprache wählen, merkt sich ein Cookie `lcr_lang` (ein Jahr) diese Wahl. Es enthält nur sie.
-- **Technische Protokolle**: Das Hosting ([bunny.net](https://bunny.net/privacy/), Slowenien, Server in Europa) kann die IP-Adresse und die aufgerufenen Seiten kurz speichern, um Sicherheit und Betrieb der Website zu gewährleisten.
+- **Technische Protokolle und Reichweitenmessung**: Wenn Sie diese Website besuchen, speichert unser Hosting [bunny.net](https://bunny.net/privacy/) (EU) 3 Tage lang technische Protokolle mit Ihrer IP-Adresse, Ihrem Browser, den aufgerufenen Seiten und der Herkunftswebsite. Diese Protokolle werden regelmässig, ohne gespeichert zu werden, über GitHub Actions (USA) an [GoatCounter](https://www.goatcounter.com/help/privacy) (EU) übermittelt, das die IP-Adresse nur zur Unterscheidung der Besuche verwendet, höchstens 8 Stunden lang, und danach nur anonyme Statistiken behält. In den USA wird keine IP-Adresse gespeichert. Die Reichweitenmessung verwendet kein Cookie. Rechtsgrundlage: berechtigtes Interesse (Reichweitenmessung).
 - **Karten**: Eine angezeigte Karte lädt ihre Kacheln von [OpenStreetMap](https://wiki.osmfoundation.org/wiki/Privacy_Policy), das dabei Ihre IP-Adresse erhält.
 
 ### Newsletter

@@ -19,6 +19,9 @@ module "prod" {
   # Google Analytics is disabled (hugo.toml): its sources are kept out of the
   # Content-Security-Policy (googletagmanager.com could load any script).
   analytics = false
+
+  # Visits counted from the access logs (GoatCounter, see README "Privacy").
+  log_anonymized = false
 }
 
 # Staging environment: validate a version here before deploying it to prod.

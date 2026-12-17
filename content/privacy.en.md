@@ -6,18 +6,18 @@ description: "Personal data handled by lecolroule.fr: no tracking cookies, newsl
 ogImage: /images/vue_hiver1.jpg
 ---
 
-*Last updated: 2026-11-22.*
+*Last updated: 2026-12-17.*
 
 This site is run by Hélène and Charles, owners of the Le Col Roulé apartment in Valloire. For any question about your data: [contact@lecolroule.fr](mailto:contact@lecolroule.fr).
 
 ### What we do not do
 
-No tracking cookies, no audience measurement, no advertising, no fonts or scripts loaded from a third-party service. That is why the site has no consent banner.
+No tracking cookies, no audience measurement script, no advertising, no fonts or scripts loaded from a third-party service. That is why the site has no consent banner.
 
 ### What the site records
 
 - **Language choice**: if you pick a language in the menu, a cookie `lcr_lang` (one year) remembers it. It only holds that choice.
-- **Technical logs**: the host ([bunny.net](https://bunny.net/privacy/), Slovenia, servers in Europe) may briefly keep the IP address and the pages requested, to keep the site secure and working.
+- **Technical logs and audience measurement**: when you visit this site, our host [bunny.net](https://bunny.net/privacy/) (EU) keeps for 3 days technical logs holding your IP address, your browser, the pages visited and the referring site. These logs are passed on regularly, without being stored, through GitHub Actions (United States) to [GoatCounter](https://www.goatcounter.com/help/privacy) (EU), which uses the IP address only to tell visits apart, for 8 hours at most, then keeps only anonymous statistics. No IP address is stored in the United States. Audience measurement uses no cookie. Legal basis: legitimate interest (audience measurement).
 - **Maps**: a map on display loads its tiles from [OpenStreetMap](https://wiki.osmfoundation.org/wiki/Privacy_Policy), which then receives your IP address.
 
 ### Newsletter

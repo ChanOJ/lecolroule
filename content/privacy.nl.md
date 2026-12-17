@@ -6,18 +6,18 @@ description: "Persoonsgegevens op lecolroule.fr: geen trackingcookies, inschrijv
 ogImage: /images/vue_hiver1.jpg
 ---
 
-*Laatst bijgewerkt: 2026-11-22.*
+*Laatst bijgewerkt: 2026-12-17.*
 
 Deze site wordt beheerd door Hélène en Charles, eigenaars van het appartement Le Col Roulé in Valloire. Vragen over uw gegevens: [contact@lecolroule.fr](mailto:contact@lecolroule.fr).
 
 ### Wat we niet doen
 
-Geen trackingcookies, geen bezoekersstatistieken, geen reclame, geen lettertypen of scripts van externe diensten. Daarom heeft de site geen cookiebanner.
+Geen trackingcookies, geen script voor bezoekersstatistieken, geen reclame, geen lettertypen of scripts van externe diensten. Daarom heeft de site geen cookiebanner.
 
 ### Wat de site vastlegt
 
 - **Taalkeuze**: kiest u een taal in het menu, dan onthoudt een cookie `lcr_lang` (een jaar) die keuze. Het bevat niets anders.
-- **Technische logbestanden**: de hostingpartij ([bunny.net](https://bunny.net/privacy/), Slovenië, servers in Europa) kan het IP-adres en de opgevraagde pagina's kort bewaren voor de veiligheid en de werking van de site.
+- **Technische logbestanden en bezoekersstatistieken**: wanneer u deze site bezoekt, bewaart onze hostingpartij [bunny.net](https://bunny.net/privacy/) (EU) 3 dagen lang technische logbestanden met uw IP-adres, uw browser, de bekeken pagina's en de site waar u vandaan komt. Deze logbestanden worden regelmatig, zonder te worden opgeslagen, via GitHub Actions (Verenigde Staten) doorgegeven aan [GoatCounter](https://www.goatcounter.com/help/privacy) (EU), dat het IP-adres alleen gebruikt om bezoeken te onderscheiden, hoogstens 8 uur lang, en daarna alleen anonieme statistieken bewaart. In de Verenigde Staten wordt geen IP-adres opgeslagen. De bezoekersstatistieken gebruiken geen cookie. Rechtsgrond: gerechtvaardigd belang (bezoekersstatistieken).
 - **Kaarten**: een getoonde kaart laadt zijn tegels van [OpenStreetMap](https://wiki.osmfoundation.org/wiki/Privacy_Policy), dat dan uw IP-adres ontvangt.
 
 ### Nieuwsbrief
