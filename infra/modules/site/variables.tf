@@ -62,3 +62,9 @@ variable "not_found_page" {
   type        = string
   default     = "/404.html"
 }
+
+variable "log_anonymized" {
+  description = "Mask the last part of visitors' IP addresses in the access logs. Set to false only for an environment whose visits are counted (see the privacy page)."
+  type        = bool
+  default     = true
+}
