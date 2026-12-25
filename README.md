@@ -26,8 +26,8 @@ bunny.net (Storage Zone + Pull Zone) and Bunny DNS; the domains are registered a
   `dns-migration.md` (moving a domain to Bunny DNS).
 - `AGENTS.md`: instructions for coding agents; `TODO.md`: what is left to do.
 
-Local preview: `hugo server --renderToMemory --bind 0.0.0.0 --port 1313` (keeps `dist/` untouched; same
-as the `hugo` entry of `.claude/launch.json`), then http://localhost:1313/fr/. From a phone on the same
+Local preview: `hugo server --renderToMemory --bind 0.0.0.0 --port 1313` (keeps `dist/`
+untouched), then http://localhost:1313/fr/. From a phone on the same
 network, add `--baseURL http://<LAN address of the Mac>:1313` (`ipconfig getifaddr en0`).
 
 ## Editing content

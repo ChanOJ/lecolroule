@@ -43,8 +43,8 @@ override.tf.json
 # Hugo
 /resources/_gen/
 
-# Claude Code: personal settings (permissions, local paths). .claude/launch.json is shared.
-.claude/settings.local.json
+# Harness files: never committed (setup and preview commands are in the README).
+.claude/
 
 # Font Awesome subset, made by scripts/fonts.py (deployment workflow).
 /assets/fontawesome/
