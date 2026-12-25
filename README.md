@@ -24,7 +24,7 @@ bunny.net (Storage Zone + Pull Zone) and Bunny DNS; the domains are registered a
 
 - `docs/`: long guides, kept out of this README: `3d-visit.md` (the 3D model and its visit),
   `dns-migration.md` (moving a domain to Bunny DNS).
-- `AGENTS.md`: instructions for coding agents (`CLAUDE.md` only imports it); `TODO.md`: what is left to do.
+- `AGENTS.md`: instructions for coding agents; `TODO.md`: what is left to do.
 
 Local preview: `hugo server --renderToMemory --bind 0.0.0.0 --port 1313` (keeps `dist/` untouched; same
 as the `hugo` entry of `.claude/launch.json`), then http://localhost:1313/fr/. From a phone on the same

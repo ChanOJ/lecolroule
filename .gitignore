@@ -49,3 +49,6 @@ override.tf.json
 # Font Awesome subset, made by scripts/fonts.py (deployment workflow).
 /assets/fontawesome/
 !scripts/gbp.env
+
+# Claude Code reads AGENTS.md by itself: a CLAUDE.md would hide it.
+CLAUDE.md
